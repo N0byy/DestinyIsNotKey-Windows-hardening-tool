@@ -1,8 +1,8 @@
-# DestinyisKey
+# DestinyisNotKey
 
 **Advanced Windows System Hardening & Privacy Script**
 
-DestinyisKey is an advanced Windows batch script designed to configure system security policies, reduce unnecessary data collection, modify services and registry settings, and provide greater control over Windows configuration.
+DestinyisNotKey is an advanced Windows batch script designed to configure system security policies, reduce unnecessary data collection, modify services and registry settings, and provide greater control over Windows configuration.
 
 ## Features
 
@@ -14,7 +14,7 @@ DestinyisKey is an advanced Windows batch script designed to configure system se
 
 ## Requirements
 
-- Windows 10 / Windows 11 (specify tested versions).
+ Windows 11 (specify tested versions).
 - Administrator privileges.
 - A backup of important data and system settings.
 
